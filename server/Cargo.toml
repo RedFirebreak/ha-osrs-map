@@ -23,7 +23,7 @@ data-encoding = { version = "2.9.0", features = ["alloc"] }
 regex = "1.11.2"
 arc-swap = "1.7.1"
 ureq = { version = "3", default-features = false, features = ["json", "rustls", "rustls-webpki-roots"] }
-mimalloc = "0.1.48"
+mimalloc = "3.0.0"
 urlencoding = "2.1.3"
 futures-util = "0.3.31"
 rand = "0.10"
